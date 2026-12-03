@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stem -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,35 L54,82" />
+
+    <!-- Top Grain Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,35 C51,31 51,23 54,19 C57,23 57,31 54,35 Z" />
+
+    <!-- Left Upper Grain -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44 C49,44 45,40 45,36 C45,32 54,30 54,30 C54,30 54,44 54,44 Z" />
+
+    <!-- Right Upper Grain -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44 C59,44 63,40 63,36 C63,32 54,30 54,30 C54,30 54,44 54,44 Z" />
+
+    <!-- Left Lower Grain -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 C49,54 45,50 45,46 C45,42 54,40 54,40 C54,40 54,54 54,54 Z" />
+
+    <!-- Right Lower Grain -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 C59,54 63,50 63,46 C63,42 54,40 54,40 C54,40 54,54 54,54 Z" />
+
+    <!-- Left Leaf -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,66 C42,66 36,60 36,55 C43,55 54,61 54,66 Z" />
+
+    <!-- Right Leaf -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,72 C66,72 72,66 72,61 C65,61 54,67 54,72 Z" />
+
+</vector>

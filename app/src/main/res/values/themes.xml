@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Post-splash App Theme -->
+    <style name="Theme.GreenAgroPakistan" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg_screen</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Base Splash Screen Theme -->
+    <style name="Base.Theme.GreenAgroPakistan.Splash" parent="Theme.SplashScreen.IconBackground">
+        <item name="windowSplashScreenBackground">@color/bg_screen</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_icon</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/blue_primary</item>
+        <item name="postSplashScreenTheme">@style/Theme.GreenAgroPakistan</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.GreenAgroPakistan.Splash" parent="Base.Theme.GreenAgroPakistan.Splash" />
+</resources>

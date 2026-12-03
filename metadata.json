@@ -1,0 +1,6 @@
+{
+  "name": "Green Agro Pakistan",
+  "description": "An advanced, intuitive Maund and KG Income Calculator customized for farmers and traders in Pakistan, featuring diverse weight-deduction modes, ledger list management, and elegant paper receipt sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

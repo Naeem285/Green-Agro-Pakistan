@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ensure splash icon always displays on Android 13+ regardless of launch source -->
+    <style name="Theme.GreenAgroPakistan.Splash" parent="Base.Theme.GreenAgroPakistan.Splash">
+        <item name="android:windowSplashScreenBehavior">icon_preferred</item>
+    </style>
+</resources>
